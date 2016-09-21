@@ -1,0 +1,62 @@
+## ブログのメタ情報を設定しましょう
+
+front matterと呼ばれる箇所です。
+
+```
++++
+author = "のびすけ"
+categories = ["", ""]
+date = "2016-09-09T20:50:01+09:00"
+description = ""
+draft = true
+members = "n0bisuke"
+project_id = "019"
+series = ["", ""]
+slug = "setup-new-mac-app"
+tags = ["", ""]
+title = "setup-new-mac-app"
+
++++
+```
+
+### titleの変更
+
+titileの部分に記事のタイトルを書いてください。
+
+### seriesの設定
+
+シリーズに属する場合はここにシリーズ名を書いてください。
+
+```
+series = ["nodejs", ""]
+```
+
+### slugは要注意
+
+**これは厳重注意です。あとから修正がほぼきかないので**
+
+記事作成のタイミングで、slugはデフォルトでいれこまれてますが
+
+`https://dotstud.io/blog/(ここにslug)` といった形で公開やシェアされるURLになります。
+
+ここに誤字などが無いか確認しましょう。
+
+### dateの日時も要注意
+
+dateはデフォルトで作成したタイミングの日時が入りますが、記事を公開する予定の日付に修正してください。
+
+##  画像レギュレーション [WIP]
+
+### 画像サイズ
+アイキャッチ：715 x 400 px  
+サムネイル　：350 x 215 px  
+記事内画像　：645 x 400 px  
+
+### 画像の命名規則
+00_eyecatch.png（PC用）  
+00_sp-eyecatch.png（スマホ用）  
+00_thumbnail.png（サムネイル）  
+01_hogehoge.png（好きに命名）  
+02_hogehoge.png  
+…  
+…  
